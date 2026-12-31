@@ -49,15 +49,16 @@ until we reach a sub-kilobyte ELF binary.
 | 38 | [tiny-kafka-broker](38-tiny-kafka-broker/) | Kafka-like broker: partitioned topics, consumer groups, ring buffers | ~14 KB |
 | 39 | [tiny-kafka-pubsub](39-tiny-kafka-pubsub/) | Kafka-style pub/sub broker with topic filters | ~14 KB |
 | 40 | [tiny-kafka-cluster](40-tiny-kafka-cluster/) | Multi-broker Kafka cluster with partitions and consumer groups | ~14 KB |
+| 46 | [tiny-chip8](46-tiny-chip8/) | CHIP-8 emulator: 35 opcodes, 64x32 terminal framebuffer, 60 Hz timers | 8.4 KiB |
 
 *Requires nightly toolchain. Exact size depends on toolchain version.
 
-Examples 09-40 are practical utilities proving tiny binaries can do real work,
+Examples 09-46 are practical utilities proving tiny binaries can do real work,
 all using the no_std + libc pattern from example 03.
 
 ## Building
 
-Examples 02-04 and 09-40 are workspace members and build together:
+Examples 02-04 and 09-46 are workspace members and build together:
 
 ```sh
 cargo build --release
