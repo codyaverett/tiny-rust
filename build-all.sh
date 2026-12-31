@@ -10,7 +10,7 @@ echo
 echo "--- Building 01-release-opts (standalone) ---"
 cargo build --release --manifest-path 01-release-opts/Cargo.toml 2>&1
 
-echo "--- Building workspace members (02-04, 09-37) ---"
+echo "--- Building workspace members (02-04, 09-46) ---"
 cargo build --release 2>&1
 
 echo "--- Building 05-tiny-wasm (wasm32, standalone) ---"
@@ -61,6 +61,7 @@ bins=(
     "target/release/tiny-kafka-broker"
     "target/release/tiny-kafka-pubsub"
     "target/release/tiny-kafka-cluster"
+    "target/release/tiny-chip8"
 )
 names=(
     "01-release-opts"
@@ -100,6 +101,7 @@ names=(
     "38-tiny-kafka-broker"
     "39-tiny-kafka-pubsub"
     "40-tiny-kafka-cluster"
+    "46-tiny-chip8"
 )
 
 for i in "${!bins[@]}"; do
