@@ -1,0 +1,13 @@
+[package]
+name = "tiny-chip8"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libc = { version = "0.2", default-features = false }
+
+[package.metadata.tiny]
+class  = "emulators-languages"
+build  = "hosted"
+domain = "emulators"
+series = "emulate-the-classics"

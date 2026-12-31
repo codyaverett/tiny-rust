@@ -35,6 +35,7 @@ members = [
     "38-tiny-kafka-broker",
     "39-tiny-kafka-pubsub",
     "40-tiny-kafka-cluster",
+    "46-tiny-chip8",
 ]
 exclude = [
     "01-release-opts",
